@@ -1,0 +1,22 @@
+# env — NEVER commit keys
+.env.local
+.env*.local
+
+# Next.js
+.next/
+out/
+node_modules/
+
+# Build
+dist/
+build/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Local Claude Code state
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# Vercel
+.vercel

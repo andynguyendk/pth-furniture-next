@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "siteName": "PTH Furniture",
+    "tagline": "Where Heritage Lives",
+    "description": "Handcrafted Vietnamese furniture — where traditional artisanship meets refined contemporary living.",
+    "locale": "en-AU"
+  },
+  "nav": {
+    "collections": "Collections",
+    "craftsmanship": "Craftsmanship",
+    "configure": "Configure",
+    "story": "Our Story",
+    "contact": "Contact",
+    "language": "Tiếng Việt",
+    "cart": "Cart",
+    "search": "Search",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu"
+  },
+  "hero": {
+    "eyebrow": "Est. 2018 · Hội An, Việt Nam",
+    "headline1": "Furniture",
+    "headline2": "as Living",
+    "headline3": "Heritage",
+    "subheadline": "Each piece carries the memory of the forest, the patience of the artisan, and centuries of Vietnamese tradition.",
+    "cta": "Explore Collections",
+    "ctaSecondary": "Watch the Craft",
+    "scrollPrompt": "Scroll to discover",
+    "verticalText": "Traditional Craft · Vietnamese Heritage",
+    "charsDecoration": "家具"
+  },
+  "craft": {
+    "eyebrow": "The Art of Making",
+    "headline": "Every Cut Tells a Story",
+    "body": "In the workshops of Hội An, master artisans have shaped wood for generations. The same hand positions, the same slow-curing lacquer, the same reverence for grain direction — these are not techniques, they are inheritance.",
+    "stat1Value": "40+",
+    "stat1Label": "Years of craft",
+    "stat2Value": "120",
+    "stat2Label": "Artisan hours per piece",
+    "stat3Value": "3",
+    "stat3Label": "Generations of masters",
+    "videoCaption": "Artisans at work · Hội An Workshop",
+    "charsDecoration": "職人"
+  },
+  "collections": {
+    "eyebrow": "Collections",
+    "headline": "Curated for the Refined Home",
+    "filterAll": "All",
+    "filterLiving": "Living",
+    "filterDining": "Dining",
+    "filterBedroom": "Bedroom",
+    "filterOutdoor": "Outdoor",
+    "filterStorage": "Storage",
+    "viewProduct": "View Details",
+    "configure": "Configure",
+    "addToCart": "Add to Cart",
+    "viewAll": "View All Collections",
+    "charsDecoration": "選品"
+  },
+  "configurator": {
+    "eyebrow": "3D Configurator",
+    "headline": "Make It Yours",
+    "subheadline": "Customise wood finish, fabric, and dimensions. See it in your space with AR.",
+    "woodFinish": "Wood Finish",
+    "fabric": "Fabric & Upholstery",
+    "dimensions": "Dimensions",
+    "viewInAR": "View in Your Room",
+    "arUnsupported": "AR requires iOS 12+ or Android 8+ with Chrome",
+    "saveConfig": "Save Configuration",
+    "shareConfig": "Share",
+    "addConfigToCart": "Add to Cart",
+    "resetConfig": "Reset",
+    "charsDecoration": "設計"
+  },
+  "story": {
+    "eyebrow": "Our Story",
+    "headline": "Rooted in Vietnam,\nRefined for the World",
+    "body1": "PTH Furniture was born from a belief that the most beautiful objects carry time within them. Founded in Hội An — a city where Japanese merchants, Chinese traders, and Vietnamese artisans shaped a unique aesthetic over four centuries — our pieces are made in the same spirit.",
+    "body2": "We work with master woodworkers (thợ mộc) whose families have shaped teak, rosewood, and lacquer for generations. Every joint is cut by hand. Every surface is finished with the patience that only a craftsperson who understands legacy can bring.",
+    "body3": "We ship to Australia, across Asia-Pacific, and worldwide. Each delivery includes a certificate of craftsmanship with the name of the primary artisan who built your piece.",
+    "cta": "Read the Full Story",
+    "charsDecoration": "物語"
+  },
+  "ar": {
+    "eyebrow": "Augmented Reality",
+    "headline": "See It in Your Space",
+    "body": "Place any PTH piece in your room before you commit. Our WebAR experience works directly in your mobile browser — no app download required.",
+    "cta": "Launch AR Preview",
+    "instructions": "Point your camera at a flat surface to place the furniture",
+    "charsDecoration": "空間"
+  },
+  "footer": {
+    "tagline": "Handcrafted in Việt Nam.\nDelivered to Your World.",
+    "collections": "Collections",
+    "about": "About",
+    "craft": "Craftsmanship",
+    "sustainability": "Sustainability",
+    "press": "Press",
+    "care": "Care Guide",
+    "shipping": "Shipping",
+    "returns": "Returns",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2024 PTH Furniture. All rights reserved.",
+    "madeWith": "Crafted with care in Hội An, Việt Nam",
+    "address": "Level 5, 123 George St, Sydney NSW 2000",
+    "email": "hello@pthfurniture.com.au",
+    "social": {
+      "instagram": "Instagram",
+      "pinterest": "Pinterest",
+      "youtube": "YouTube"
+    },
+    "charsDecoration": "家"
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "ariaLang": "Language switcher",
+    "loading": "Loading",
+    "arLoading": "Preparing AR experience",
+    "modelLoading": "Loading 3D model"
+  }
+}

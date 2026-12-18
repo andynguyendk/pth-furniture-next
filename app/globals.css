@@ -1,0 +1,188 @@
+/* ─── Font imports — must come before every other rule or browsers drop it ──── */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cormorant+Infant:wght@300;400;500&family=Inter:wght@300;400;500&family=Be+Vietnam+Pro:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── CSS Custom Properties ─────────────────────────────────────────────────── */
+:root {
+  /* Font vars for Tailwind fontFamily */
+  --font-cormorant: "Cormorant";
+  --font-cormorant-infant: "Cormorant Infant";
+  --font-inter: "Inter";
+  --font-be-vietnam-pro: "Be Vietnam Pro";
+  --font-dm-mono: "DM Mono";
+
+  /* Color tokens */
+  --color-ink: #000000;
+  --color-linen: #E9E6E3;
+  --color-jade: #4A7C6F;
+  --color-gold: #C9A96E;
+  --color-lacquer: #8B1A1A;
+}
+
+/* ─── Base resets ───────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  /* Prevent layout shift from scrollbar */
+  scrollbar-gutter: stable;
+  /* Smooth font rendering */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  @apply bg-linen-pure text-ink font-sans;
+  /* Default cursor hidden — replaced by CustomCursor on pointer devices */
+  cursor: none;
+  overflow-x: hidden;
+}
+
+/* Restore cursor on touch devices */
+@media (pointer: coarse) {
+  body { cursor: auto; }
+}
+
+/* ─── Selection color ──────────────────────────────────────────────────────── */
+::selection {
+  background: #C9A96E22;
+  color: #000000;
+}
+
+/* ─── Scrollbar styling ─────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #C9A96E40; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #C9A96E80; }
+
+/* ─── Focus styles — accessible but minimal ────────────────────────────────── */
+:focus-visible {
+  outline: 1.5px solid #C9A96E;
+  outline-offset: 3px;
+}
+
+/* ─── Vietnamese typography — ligatures & diacritics ───────────────────────── */
+:lang(vi) {
+  font-family: var(--font-be-vietnam-pro), var(--font-inter), system-ui, sans-serif;
+  word-break: break-word;
+  hyphens: none; /* Vietnamese doesn't hyphenate */
+}
+
+:lang(vi) h1,
+:lang(vi) h2,
+:lang(vi) h3 {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+/* ─── Tategaki (vertical text) — ensure CJK renders upright ───────────────── */
+.tategaki {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.tategaki-upright {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+/* ─── Mây và sóng — wave transition overlay ────────────────────────────────── */
+.wave-transition-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, #E9E6E3 0%, transparent 70%);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.wave-transition-overlay.active {
+  animation: wave-ripple 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+/* ─── Latticework (lưới gỗ) broken grid accent lines ──────────────────────── */
+.luoi-go-accent::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 59px,
+      rgba(201, 169, 110, 0.06) 59px,
+      rgba(201, 169, 110, 0.06) 60px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 59px,
+      rgba(201, 169, 110, 0.06) 59px,
+      rgba(201, 169, 110, 0.06) 60px
+    );
+  pointer-events: none;
+}
+
+/* ─── Product card hover reveal ─────────────────────────────────────────────── */
+.product-card-overlay {
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.product-card:hover .product-card-overlay,
+.product-card:focus-within .product-card-overlay {
+  clip-path: inset(0 0 0 0);
+}
+
+/* ─── Ink wash text reveal (GSAP SplitText helper) ──────────────────────────── */
+.overflow-clip-line {
+  overflow: hidden;
+  display: block;
+}
+
+/* ─── Three.js canvas z-layering ────────────────────────────────────────────── */
+canvas {
+  display: block;
+  touch-action: none;
+}
+
+/* ─── Range input — custom track/thumb used by Configurator ────────────────── */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  background: transparent;
+  height: 1px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  opacity: 0;
+}
+
+/* ─── Print — remove animations ─────────────────────────────────────────────── */
+@media print {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ─── Reduce motion — respect user preference ───────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

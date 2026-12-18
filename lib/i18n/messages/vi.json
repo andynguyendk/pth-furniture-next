@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "siteName": "PTH Furniture",
+    "tagline": "Nơi Di Sản Sống",
+    "description": "Nội thất thủ công Việt Nam — nơi nghề thủ công truyền thống gặp gỡ phong cách sống tinh tế hiện đại.",
+    "locale": "vi-VN"
+  },
+  "nav": {
+    "collections": "Bộ Sưu Tập",
+    "craftsmanship": "Nghề Thủ Công",
+    "configure": "Tùy Chỉnh",
+    "story": "Câu Chuyện",
+    "contact": "Liên Hệ",
+    "language": "English",
+    "cart": "Giỏ Hàng",
+    "search": "Tìm Kiếm",
+    "menuOpen": "Mở menu",
+    "menuClose": "Đóng menu"
+  },
+  "hero": {
+    "eyebrow": "Thành lập 2018 · Hội An, Việt Nam",
+    "headline1": "Nội Thất",
+    "headline2": "Như Di Sản",
+    "headline3": "Sống Mãi",
+    "subheadline": "Mỗi tác phẩm mang trong mình ký ức của rừng già, sự kiên nhẫn của người thợ, và hàng thế kỷ văn hóa Việt.",
+    "cta": "Khám Phá Bộ Sưu Tập",
+    "ctaSecondary": "Xem Nghề Thủ Công",
+    "scrollPrompt": "Cuộn để khám phá",
+    "verticalText": "Nghề Thủ Công · Di Sản Việt Nam",
+    "charsDecoration": "家具"
+  },
+  "craft": {
+    "eyebrow": "Nghệ Thuật Tạo Tác",
+    "headline": "Mỗi Đường Đục Kể Một Câu Chuyện",
+    "body": "Tại những xưởng mộc ở Hội An, các nghệ nhân tài hoa đã tạo hình gỗ qua nhiều thế hệ. Cùng những tư thế đôi tay ấy, cùng loại sơn mài chờ khô chậm rãi ấy, cùng sự kính trọng với thớ gỗ ấy — đây không chỉ là kỹ thuật, mà là di sản được trao truyền.",
+    "stat1Value": "40+",
+    "stat1Label": "Năm kinh nghiệm",
+    "stat2Value": "120",
+    "stat2Label": "Giờ thủ công mỗi tác phẩm",
+    "stat3Value": "3",
+    "stat3Label": "Thế hệ nghệ nhân",
+    "videoCaption": "Nghệ nhân làm việc · Xưởng Hội An",
+    "charsDecoration": "職人"
+  },
+  "collections": {
+    "eyebrow": "Bộ Sưu Tập",
+    "headline": "Tinh Tuyển Cho Ngôi Nhà Sang Trọng",
+    "filterAll": "Tất Cả",
+    "filterLiving": "Phòng Khách",
+    "filterDining": "Phòng Ăn",
+    "filterBedroom": "Phòng Ngủ",
+    "filterOutdoor": "Ngoài Trời",
+    "filterStorage": "Lưu Trữ",
+    "viewProduct": "Xem Chi Tiết",
+    "configure": "Tùy Chỉnh",
+    "addToCart": "Thêm Vào Giỏ",
+    "viewAll": "Xem Tất Cả Bộ Sưu Tập",
+    "charsDecoration": "選品"
+  },
+  "configurator": {
+    "eyebrow": "Cấu Hình 3D",
+    "headline": "Tạo Nên Phong Cách Của Bạn",
+    "subheadline": "Tùy chỉnh màu gỗ, vải bọc và kích thước. Xem trước trong không gian thực của bạn với AR.",
+    "woodFinish": "Màu Gỗ",
+    "fabric": "Vải & Bọc",
+    "dimensions": "Kích Thước",
+    "viewInAR": "Xem Trong Phòng Của Bạn",
+    "arUnsupported": "AR yêu cầu iOS 12+ hoặc Android 8+ với Chrome",
+    "saveConfig": "Lưu Cấu Hình",
+    "shareConfig": "Chia Sẻ",
+    "addConfigToCart": "Thêm Vào Giỏ",
+    "resetConfig": "Đặt Lại",
+    "charsDecoration": "設計"
+  },
+  "story": {
+    "eyebrow": "Câu Chuyện Của Chúng Tôi",
+    "headline": "Bén Rễ Từ Việt Nam,\nVươn Ra Thế Giới",
+    "body1": "PTH Furniture được sinh ra từ niềm tin rằng những vật phẩm đẹp nhất đều mang trong mình dấu vết của thời gian. Được thành lập tại Hội An — thành phố nơi thương nhân Nhật Bản, thương lái Trung Hoa và nghệ nhân Việt Nam đã cùng nhau hun đúc một mỹ học độc đáo qua bốn thế kỷ — những tác phẩm của chúng tôi được tạo ra trong tinh thần ấy.",
+    "body2": "Chúng tôi cộng tác với những thợ mộc bậc thầy, những gia đình đã chạm khắc gỗ teak, gỗ hồng mộc và sơn mài qua nhiều thế hệ. Mỗi mộng nối được đục bằng tay. Mỗi bề mặt được hoàn thiện với sự kiên nhẫn mà chỉ người thợ thấu hiểu di sản mới có được.",
+    "body3": "Chúng tôi giao hàng đến Úc, khắp châu Á-Thái Bình Dương và toàn thế giới. Mỗi lần giao hàng đều kèm theo chứng nhận thủ công với tên nghệ nhân chính đã tạo ra tác phẩm của bạn.",
+    "cta": "Đọc Câu Chuyện Đầy Đủ",
+    "charsDecoration": "物語"
+  },
+  "ar": {
+    "eyebrow": "Thực Tế Tăng Cường",
+    "headline": "Xem Trước Trong Không Gian Của Bạn",
+    "body": "Đặt bất kỳ tác phẩm PTH nào vào phòng của bạn trước khi quyết định. Trải nghiệm WebAR hoạt động ngay trên trình duyệt di động — không cần tải ứng dụng.",
+    "cta": "Khởi Động AR",
+    "instructions": "Hướng camera vào một bề mặt phẳng để đặt nội thất",
+    "charsDecoration": "空間"
+  },
+  "footer": {
+    "tagline": "Thủ Công Tại Việt Nam.\nGiao Đến Thế Giới Của Bạn.",
+    "collections": "Bộ Sưu Tập",
+    "about": "Về Chúng Tôi",
+    "craft": "Nghề Thủ Công",
+    "sustainability": "Bền Vững",
+    "press": "Báo Chí",
+    "care": "Hướng Dẫn Bảo Quản",
+    "shipping": "Vận Chuyển",
+    "returns": "Đổi Trả",
+    "contact": "Liên Hệ",
+    "privacy": "Chính Sách Bảo Mật",
+    "terms": "Điều Khoản Dịch Vụ",
+    "copyright": "© 2024 PTH Furniture. Bảo lưu mọi quyền.",
+    "madeWith": "Thủ công tại Hội An, Việt Nam",
+    "address": "Level 5, 123 George St, Sydney NSW 2000",
+    "email": "hello@pthfurniture.com.au",
+    "social": {
+      "instagram": "Instagram",
+      "pinterest": "Pinterest",
+      "youtube": "YouTube"
+    },
+    "charsDecoration": "家"
+  },
+  "a11y": {
+    "skipToContent": "Chuyển đến nội dung chính",
+    "openMenu": "Mở menu điều hướng",
+    "closeMenu": "Đóng menu điều hướng",
+    "ariaLang": "Chuyển đổi ngôn ngữ",
+    "loading": "Đang tải",
+    "arLoading": "Đang chuẩn bị trải nghiệm AR",
+    "modelLoading": "Đang tải mô hình 3D"
+  }
+}
