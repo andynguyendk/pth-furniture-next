@@ -121,5 +121,110 @@
     "loading": "Loading",
     "arLoading": "Preparing AR experience",
     "modelLoading": "Loading 3D model"
+  },
+  "home": {
+    "nav": {
+      "label": "Main navigation",
+      "collections": "Collections",
+      "altars": "Altar Tables",
+      "shrines": "Shrines & Cabinets",
+      "statues": "Wooden Statues",
+      "story": "Our Story",
+      "workshop": "Workshop",
+      "contact": "Contact"
+    },
+    "menu": "Menu",
+    "search": "Search",
+    "account": "Account",
+    "cart": "Cart",
+    "close": "Close",
+    "switchLanguage": "Tiếng Việt",
+    "heroTitle": "Where Heritage Lives",
+    "heroTitleSecondary": "Nơi cội nguồn ở lại",
+    "heroAlt": "Carved Vietnamese altar with a brass set in a sunlit room",
+    "heroDescription": "Hand-carved Vietnamese altars and sacred timber furniture, crafted by generations of artisans and delivered to Australian homes.",
+    "explore": "Explore Collections",
+    "craftsmanship": "Our Craftsmanship",
+    "promises": {
+      "label": "Our commitments",
+      "craft": "Generational Craftsmanship",
+      "timber": "Premium Red Timber & Teak",
+      "bespoke": "Custom Sizing & Bespoke Finish",
+      "delivery": "Secure Australia-wide Delivery"
+    },
+    "collections": "Curated Categories",
+    "arrivals": "New Arrivals & Masterpieces",
+    "viewAll": "View all",
+    "collapse": "Show less",
+    "new": "New",
+    "bestseller": "Bestseller",
+    "quickView": "Quick view",
+    "addToCart": "Add to cart",
+    "samplePrice": "Sample price",
+    "searchPlaceholder": "Search for an altar, shrine or statue",
+    "noResults": "No pieces match your search.",
+    "emptyCart": "Your preview cart is empty.",
+    "cartMessage": "This is a preview cart. Contact us for a quote.",
+    "accountMessage": "Contact PTH Furniture for help with an enquiry or an existing order.",
+    "remove": "Remove",
+    "story": {
+      "eyebrow": "Heritage & Philosophy",
+      "description": "We carve altars to honour those who came before us, carrying a tradition from Vietnamese workshops into Australian homes."
+    },
+    "workshop": {
+      "eyebrow": "The Workshop — Preserving the Craft",
+      "title": "Carved in Vietnam, Kept in Australia",
+      "description": "Artisans in Đồng Nai cut, carve and lacquer each altar by hand. We deliver their work to Australian homes so it can be passed down through generations.",
+      "imageAlt": "Detail of a hand-carved Vietnamese altar",
+      "cta": "Read Our Story"
+    },
+    "categories": {
+      "altar-tables": {
+        "name": "Altar Tables",
+        "secondary": "Bàn thờ"
+      },
+      "shrines": {
+        "name": "Altar Shrines",
+        "secondary": "Tủ thờ"
+      },
+      "wooden-statues": {
+        "name": "Wooden Statues",
+        "secondary": "Tượng gỗ"
+      },
+      "furniture": {
+        "name": "Traditional Furniture",
+        "secondary": "Nội thất gỗ"
+      }
+    },
+    "products": {
+      "brass-shrine": {
+        "name": "Small Shrine with Brass Set",
+        "secondary": "Am thờ kèm bộ đồng"
+      },
+      "buddha-shrine": {
+        "name": "Hand-Carved Shrine, Laughing Buddha",
+        "secondary": "Am thờ Di Lặc"
+      },
+      "altar-desk": {
+        "name": "Altar Desk & Side Shrine",
+        "secondary": "Bàn thờ và am thờ phụ"
+      },
+      "golden-shrine": {
+        "name": "Golden Teak Shrine",
+        "secondary": "Am thờ gỗ gõ"
+      },
+      "wooden-horse": {
+        "name": "Galloping Horse Sculpture",
+        "secondary": "Tượng ngựa gỗ"
+      },
+      "rosewood-altar": {
+        "name": "Rosewood Altar Table with Brass Set",
+        "secondary": "Bàn thờ gỗ hương kèm bộ đồng"
+      },
+      "carved-chest": {
+        "name": "Traditional Carved Chest",
+        "secondary": "Tủ gỗ chạm hoa văn"
+      }
+    }
   }
 }

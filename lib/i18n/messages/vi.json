@@ -121,5 +121,110 @@
     "loading": "Đang tải",
     "arLoading": "Đang chuẩn bị trải nghiệm AR",
     "modelLoading": "Đang tải mô hình 3D"
+  },
+  "home": {
+    "nav": {
+      "label": "Điều hướng chính",
+      "collections": "Bộ sưu tập",
+      "altars": "Bàn thờ",
+      "shrines": "Tủ thờ & am thờ",
+      "statues": "Tượng gỗ",
+      "story": "Câu chuyện",
+      "workshop": "Xưởng mộc",
+      "contact": "Liên hệ"
+    },
+    "menu": "Danh mục",
+    "search": "Tìm kiếm",
+    "account": "Tài khoản",
+    "cart": "Giỏ hàng",
+    "close": "Đóng",
+    "switchLanguage": "English",
+    "heroTitle": "Nơi cội nguồn ở lại",
+    "heroTitleSecondary": "Where Heritage Lives",
+    "heroAlt": "Bàn thờ Việt chạm tay với bộ đồ thờ bằng đồng trong căn phòng ngập nắng",
+    "heroDescription": "Bàn thờ và đồ thờ gỗ do nghệ nhân Việt chạm tay, giữ gìn qua nhiều thế hệ và gửi đến các gia đình tại Úc.",
+    "explore": "Xem bộ sưu tập",
+    "craftsmanship": "Nghề chạm gỗ",
+    "promises": {
+      "label": "Cam kết của chúng tôi",
+      "craft": "Tay nghề truyền qua nhiều thế hệ",
+      "timber": "Gỗ đỏ và teak tuyển chọn",
+      "bespoke": "Đặt kích thước và màu hoàn thiện",
+      "delivery": "Giao hàng an toàn khắp nước Úc"
+    },
+    "collections": "Các dòng sản phẩm",
+    "arrivals": "Hàng mới & tác phẩm nổi bật",
+    "viewAll": "Xem tất cả",
+    "collapse": "Thu gọn",
+    "new": "Mới",
+    "bestseller": "Bán chạy",
+    "quickView": "Xem nhanh",
+    "addToCart": "Thêm vào giỏ",
+    "samplePrice": "Giá tạm",
+    "searchPlaceholder": "Tìm bàn thờ, tủ thờ hoặc tượng gỗ",
+    "noResults": "Không tìm thấy sản phẩm phù hợp.",
+    "emptyCart": "Giỏ hàng thử đang trống.",
+    "cartMessage": "Đây là giỏ hàng thử. Liên hệ để nhận báo giá riêng.",
+    "accountMessage": "Liên hệ PTH Furniture để được tư vấn hoặc hỗ trợ đơn hàng của bạn.",
+    "remove": "Bỏ món",
+    "story": {
+      "eyebrow": "Di sản & triết lý",
+      "description": "Mỗi bàn thờ là một cách nhớ ơn người đi trước, mang nếp nhà Việt từ xưởng mộc quê hương đến các gia đình tại Úc."
+    },
+    "workshop": {
+      "eyebrow": "Xưởng mộc — Giữ nghề chạm gỗ",
+      "title": "Chạm tại Việt Nam, Gìn giữ tại Úc",
+      "description": "Nghệ nhân Đồng Nai xẻ, chạm và phủ sơn từng bàn thờ bằng tay. Mỗi tác phẩm được gửi đến các gia đình tại Úc để gìn giữ qua nhiều thế hệ.",
+      "imageAlt": "Cận cảnh hoa văn chạm tay trên bàn thờ Việt",
+      "cta": "Đọc câu chuyện"
+    },
+    "categories": {
+      "altar-tables": {
+        "name": "Bàn thờ",
+        "secondary": "Altar Tables"
+      },
+      "shrines": {
+        "name": "Tủ thờ",
+        "secondary": "Altar Shrines"
+      },
+      "wooden-statues": {
+        "name": "Tượng gỗ",
+        "secondary": "Wooden Statues"
+      },
+      "furniture": {
+        "name": "Nội thất gỗ",
+        "secondary": "Traditional Furniture"
+      }
+    },
+    "products": {
+      "brass-shrine": {
+        "name": "Am thờ kèm bộ đồng",
+        "secondary": "Small Shrine with Brass Set"
+      },
+      "buddha-shrine": {
+        "name": "Am thờ Di Lặc",
+        "secondary": "Hand-Carved Shrine, Laughing Buddha"
+      },
+      "altar-desk": {
+        "name": "Bàn thờ và am thờ phụ",
+        "secondary": "Altar Desk & Side Shrine"
+      },
+      "golden-shrine": {
+        "name": "Am thờ gỗ gõ",
+        "secondary": "Golden Teak Shrine"
+      },
+      "wooden-horse": {
+        "name": "Tượng ngựa gỗ",
+        "secondary": "Galloping Horse Sculpture"
+      },
+      "rosewood-altar": {
+        "name": "Bàn thờ gỗ hương kèm bộ đồng",
+        "secondary": "Rosewood Altar Table with Brass Set"
+      },
+      "carved-chest": {
+        "name": "Tủ gỗ chạm hoa văn",
+        "secondary": "Traditional Carved Chest"
+      }
+    }
   }
 }

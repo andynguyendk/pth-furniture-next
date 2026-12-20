@@ -3,10 +3,6 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { locales } from "@/lib/i18n/request";
-import { Header } from "@/components/layout/Header";
-import { Footer } from "@/components/layout/Footer";
-import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
-import { CustomCursor } from "@/components/ui/CustomCursor";
 import "../globals.css";
 
 export const viewport: Viewport = {
@@ -87,18 +83,7 @@ export default async function LocaleLayout({
         </a>
 
         <NextIntlClientProvider messages={messages}>
-          <SmoothScrollProvider>
-            {/* Custom cursor — desktop only (hidden on touch via CSS) */}
-            <CustomCursor />
-
-            <Header locale={locale} />
-
-            <main id="main-content">
-              {children}
-            </main>
-
-            <Footer locale={locale} />
-          </SmoothScrollProvider>
+          {children}
         </NextIntlClientProvider>
       </body>
     </html>
