@@ -183,33 +183,27 @@
   overflow: hidden;
 }
 
-.heroRoom {
+.heroRoom,
+.heroAltar {
   object-fit: cover;
   object-position: center bottom;
 }
 
 .heroAltar {
-  position: absolute;
-  left: 51.5%;
-  bottom: 6%;
-  width: min(36%, 545px);
-  height: 78%;
-  transform: translateX(-50%);
+  transform-origin: 50% 97%;
 }
 
-.heroAltar::before {
-  content: "";
+.heroGold {
   position: absolute;
-  inset: auto -6% -2% 3%;
-  height: 13%;
-  background: radial-gradient(ellipse at center, #361a1380, transparent 69%);
-  transform: skewX(-16deg);
-}
-
-.heroAltar img {
-  object-fit: contain;
-  object-position: center bottom;
-  filter: drop-shadow(8px 9px 11px #2b1d154f);
+  inset: 7% 0 auto;
+  color: #c2913f;
+  font-family: var(--serif);
+  font-size: clamp(3.5rem, 17vw, 16.5rem);
+  font-weight: 400;
+  line-height: 1;
+  text-align: center;
+  text-shadow: 0 2px 0 #5a370f59, 0 6px 24px #321c0673;
+  white-space: nowrap;
 }
 
 .heroArt::after {
@@ -347,7 +341,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  padding: 13px 12px clamp(18px, 2vw, 30px);
+  padding: 12px 12px clamp(16px, 1.45vw, 23px);
   border-radius: 12px;
   background: radial-gradient(ellipse at 48% 22%, #faf2e7, #f3e9db 85%);
   text-align: center;
@@ -356,22 +350,22 @@
 .categoryPhoto {
   position: relative;
   width: 100%;
-  aspect-ratio: 1 / 1.13;
+  aspect-ratio: 1 / .91;
 }
 
 .categoryPhoto::before {
   content: "";
   position: absolute;
-  inset: 7% 12% 2%;
-  border-radius: 50% 50% 0 0 / 42% 42% 0 0;
-  background: linear-gradient(150deg, #e6d4bb, #eee1ce);
+  inset: 19% 16% 4%;
+  border-radius: 50% 50% 0 0 / 43% 43% 0 0;
+  background: linear-gradient(150deg, #e8d7bf, #eee1ce);
 }
 
 .categoryPhoto img {
-  object-fit: cover;
+  object-fit: contain;
   object-position: center bottom;
-  mix-blend-mode: multiply;
-  mask-image: linear-gradient(transparent, #000 6%, #000 97%, transparent);
+  padding: 5% 4% 5%;
+  filter: drop-shadow(0 4px 4px #4d321a26);
 }
 
 .category:hover .categoryName {
@@ -379,7 +373,7 @@
 }
 
 .categoryName {
-  margin-top: 13px;
+  margin-top: 8px;
   font-size: clamp(23px, 1.95vw, 31px);
   line-height: 1.05;
 }
@@ -755,9 +749,8 @@
     height: clamp(225px, 64vw, 400px);
   }
 
-  .heroAltar { left: 50%; width: min(60%, 305px); height: 86%; bottom: 9%; }
   .heroArt::after {
-    background: linear-gradient(0deg, #332117, #33211700 25%);
+    background: linear-gradient(0deg, #332117, #33211700 9%);
   }
 
   .heroCopy {
@@ -789,8 +782,7 @@
   .promises li:nth-child(n + 3) { border-top: 1px solid var(--line); }
 
   .categories { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 17px; }
-  .category { padding: 8px 7px 14px; }
-  .categoryName { margin-top: 9px; }
+  .category { padding: 7px 7px 13px; }
   .categoryName { font-size: 23px; }
   .categorySubtitle { font-size: 11px; }
   .sectionHeading { margin-bottom: 17px; }

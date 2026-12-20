@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { categories, previewImages } from "@/components/home/catalogue";
+import { HomeHeroArt } from "@/components/home/HomeHeroArt";
 import { HomeShop, HomeHeader, ProductRail } from "@/components/home/HomeShop";
 import styles from "@/components/home/home.module.css";
 
@@ -15,25 +16,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
 
         <main id="main-content">
           <section className={styles.hero} aria-labelledby="heritage-title">
-            <div className={styles.heroArt}>
-              <Image
-                className={styles.heroRoom}
-                src="/images/home/furnished-room.webp"
-                alt=""
-                fill
-                priority
-                sizes="(max-width: 700px) 150vw, (max-width: 1536px) 100vw, 1536px"
-              />
-              <div className={styles.heroAltar}>
-                <Image
-                  src="/images/parallax/altar-cut-nano.webp"
-                  alt={t("heroAlt")}
-                  fill
-                  priority
-                  sizes="(max-width: 700px) 60vw, (max-width: 1536px) 36vw, 545px"
-                />
-              </div>
-            </div>
+            <HomeHeroArt altarAlt={t("heroAlt")} />
             <div className={styles.heroCopy}>
               <h1 id="heritage-title">
                 <span>{t("heroTitle")}</span>
@@ -61,7 +44,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
                   <a key={category.id} id={category.id} href={`#${category.product}`} className={styles.category}>
                     <div className={styles.categoryPhoto}>
                       <Image
-                        src={`${previewImages}/${category.image}.webp`}
+                        src={`/images/home/categories/${category.image}.webp`}
                         alt=""
                         fill
                         sizes="(max-width: 700px) 46vw, (max-width: 1500px) 23vw, 340px"
