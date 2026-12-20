@@ -18,11 +18,11 @@ export default async function HomePage({ params: { locale } }: { params: { local
             <div className={styles.heroArt}>
               <Image
                 className={styles.heroRoom}
-                src="/images/parallax/room.webp"
+                src="/images/home/furnished-room.webp"
                 alt=""
                 fill
                 priority
-                sizes="(max-width: 700px) 125vw, 100vw"
+                sizes="(max-width: 700px) 150vw, (max-width: 1536px) 100vw, 1536px"
               />
               <div className={styles.heroAltar}>
                 <Image
@@ -30,7 +30,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
                   alt={t("heroAlt")}
                   fill
                   priority
-                  sizes="(max-width: 700px) 62vw, (max-width: 1500px) 36vw, 555px"
+                  sizes="(max-width: 700px) 60vw, (max-width: 1536px) 36vw, 545px"
                 />
               </div>
             </div>

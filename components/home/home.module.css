@@ -46,9 +46,12 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  background: linear-gradient(105deg, #46100f, var(--wine) 55%, #48100f);
+  gap: clamp(12px, 1.4vw, 20px);
+  background:
+    radial-gradient(ellipse at 50% 0%, #612219 0%, transparent 80%),
+    linear-gradient(90deg, #47100e, #521411 55%, #48100d);
   color: var(--cream);
+  box-shadow: inset 0 -1px #e5c49a20;
 }
 
 .brand {
@@ -65,7 +68,9 @@
   aspect-ratio: 1;
   place-items: center;
   border: 3px double currentColor;
-  border-radius: 32%;
+  border-radius: 39%;
+  outline: 1px solid #e5c49a80;
+  outline-offset: 2px;
   font-size: 16px;
 }
 
@@ -102,7 +107,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(11px, 1.5vw, 24px);
+  gap: clamp(11px, 1.45vw, 23px);
   font-size: 13px;
 }
 
@@ -119,7 +124,7 @@
   display: flex;
   flex: none;
   align-items: center;
-  gap: 5px;
+  gap: 3px;
   font-size: 12px;
 }
 
@@ -167,7 +172,7 @@
   display: grid;
   align-items: end;
   min-height: clamp(470px, 44.7vw, 686px);
-  background: #37261e;
+  background: #332117;
   color: var(--cream);
 }
 
@@ -180,23 +185,31 @@
 
 .heroRoom {
   object-fit: cover;
-  object-position: center 91%;
-  filter: sepia(.18);
+  object-position: center bottom;
 }
 
 .heroAltar {
   position: absolute;
-  left: 57.5%;
+  left: 51.5%;
   bottom: 6%;
-  width: min(36%, 540px);
-  height: 83%;
+  width: min(36%, 545px);
+  height: 78%;
   transform: translateX(-50%);
+}
+
+.heroAltar::before {
+  content: "";
+  position: absolute;
+  inset: auto -6% -2% 3%;
+  height: 13%;
+  background: radial-gradient(ellipse at center, #361a1380, transparent 69%);
+  transform: skewX(-16deg);
 }
 
 .heroAltar img {
   object-fit: contain;
   object-position: center bottom;
-  filter: drop-shadow(8px 10px 12px #1e100d66);
+  filter: drop-shadow(8px 9px 11px #2b1d154f);
 }
 
 .heroArt::after {
@@ -204,12 +217,12 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, #26170eb0 0%, #26170e55 26%, transparent 55%),
-    linear-gradient(0deg, #26170e66, transparent 42%);
+    radial-gradient(ellipse 76% 79% at 0% 100%, #281910e8 5%, #281910b5 34%, #28191065 55%, transparent 93%),
+    linear-gradient(0deg, #26170e45, transparent 36%);
 }
 
 .heroCopy {
-  padding: 45px var(--gutter) clamp(38px, 3.65vw, 58px);
+  padding: 45px var(--gutter) clamp(38px, 3.65vw, 56px);
 }
 
 .heroCopy h1 {
@@ -233,7 +246,7 @@
 .heroActions {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 14px;
   margin-top: 21px;
   text-transform: uppercase;
 }
@@ -281,7 +294,8 @@
 }
 
 .hero .outlineButton {
-  border-color: #f6eadca6;
+  border-color: #f6eadcb8;
+  background: #2f1d1540;
   color: var(--cream);
 }
 
@@ -293,8 +307,10 @@
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   align-items: center;
-  padding: 19px var(--gutter);
-  border-bottom: 1px solid var(--line);
+  min-height: 61px;
+  padding: 15px var(--gutter);
+  border-bottom: 1px solid #e5dbce;
+  background: #f9f5ed;
   text-align: center;
   font-size: 13px;
   line-height: 1.35;
@@ -309,7 +325,8 @@
 }
 
 .catalogue {
-  padding: clamp(44px, 4.45vw, 69px) var(--gutter) clamp(39px, 4.1vw, 65px);
+  padding: clamp(42px, 4.55vw, 70px) var(--gutter) clamp(42px, 4.5vw, 69px);
+  background: linear-gradient(155deg, #fcf8f1, #faf6ee 65%);
 }
 
 .catalogue h2 {
@@ -321,7 +338,7 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(12px, 1.3vw, 20px);
-  margin-top: 23px;
+  margin-top: 24px;
 }
 
 .category {
@@ -330,31 +347,31 @@
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 10px clamp(18px, 2vw, 30px);
-  border-radius: 11px;
-  background: radial-gradient(ellipse at 50% 24%, #f8efe1, var(--paper));
+  padding: 13px 12px clamp(18px, 2vw, 30px);
+  border-radius: 12px;
+  background: radial-gradient(ellipse at 48% 22%, #faf2e7, #f3e9db 85%);
   text-align: center;
 }
 
 .categoryPhoto {
-  isolation: isolate;
   position: relative;
   width: 100%;
-  aspect-ratio: 1 / 1.1;
+  aspect-ratio: 1 / 1.13;
 }
 
 .categoryPhoto::before {
   content: "";
   position: absolute;
-  inset: 9% 12% 4%;
-  border-radius: 52% 52% 0 0 / 40% 40% 0 0;
-  background: #e9dbc5;
+  inset: 7% 12% 2%;
+  border-radius: 50% 50% 0 0 / 42% 42% 0 0;
+  background: linear-gradient(150deg, #e6d4bb, #eee1ce);
 }
 
 .categoryPhoto img {
   object-fit: cover;
   object-position: center bottom;
   mix-blend-mode: multiply;
+  mask-image: linear-gradient(transparent, #000 6%, #000 97%, transparent);
 }
 
 .category:hover .categoryName {
@@ -362,7 +379,7 @@
 }
 
 .categoryName {
-  margin-top: 7px;
+  margin-top: 13px;
   font-size: clamp(23px, 1.95vw, 31px);
   line-height: 1.05;
 }
@@ -374,7 +391,7 @@
 }
 
 .arrivals {
-  margin-top: clamp(44px, 4.5vw, 70px);
+  margin-top: clamp(43px, 4.55vw, 70px);
 }
 
 .sectionHeading {
@@ -412,9 +429,28 @@
   overflow-x: auto;
   overscroll-behavior-inline: contain;
   scroll-snap-type: inline proximity;
-  scrollbar-color: #b5a28c #ede3d7;
-  scrollbar-width: thin;
-  padding-bottom: 20px;
+  padding-bottom: 23px;
+}
+
+.rail::-webkit-scrollbar {
+  height: 4px;
+}
+
+.rail::-webkit-scrollbar-track {
+  border-radius: 4px;
+  background: #e9e0d5;
+}
+
+.rail::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+  background: #b9a793;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .rail {
+    scrollbar-color: #b9a793 #e9e0d5;
+    scrollbar-width: thin;
+  }
 }
 
 .expanded {
@@ -442,6 +478,10 @@
   mix-blend-mode: multiply;
 }
 
+.product .productPhoto {
+  background: radial-gradient(ellipse at 52% 40%, #fffaf3 12%, #ede2d5 100%);
+}
+
 .badge {
   position: absolute;
   top: 10px;
@@ -463,7 +503,7 @@
 }
 
 .productActions button {
-  min-height: 34px;
+  min-height: 33px;
   padding-inline: 4px;
 }
 
@@ -712,17 +752,17 @@
   .heroArt {
     position: relative;
     z-index: auto;
-    height: clamp(280px, 77vw, 400px);
+    height: clamp(225px, 64vw, 400px);
   }
 
-  .heroAltar { left: 50%; width: min(62%, 305px); bottom: 11%; }
+  .heroAltar { left: 50%; width: min(60%, 305px); height: 86%; bottom: 9%; }
   .heroArt::after {
-    background: linear-gradient(0deg, #37261e, #37261e00 28%);
+    background: linear-gradient(0deg, #332117, #33211700 25%);
   }
 
   .heroCopy {
     position: relative;
-    margin-top: -12px;
+    margin-top: -6px;
     padding-top: 0;
     padding-bottom: 28px;
   }
@@ -749,14 +789,15 @@
   .promises li:nth-child(n + 3) { border-top: 1px solid var(--line); }
 
   .categories { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 17px; }
-  .category { padding: 8px 6px 14px; }
+  .category { padding: 8px 7px 14px; }
+  .categoryName { margin-top: 9px; }
   .categoryName { font-size: 23px; }
   .categorySubtitle { font-size: 11px; }
   .sectionHeading { margin-bottom: 17px; }
-  .rail { --card-width: clamp(174px, 50vw, 236px); }
+  .rail { --card-width: calc((100% - var(--card-gap)) / 2); }
   .expanded { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .productActions { inset: auto 5px 5px; gap: 4px; }
-  .productActions button { font-size: 11px; min-height: 40px; }
+  .productActions button { font-size: 11px; min-height: 40px; padding-inline: 2px; }
   .story { padding-block: 44px; }
   .story p:not(.eyebrow) { font-size: 13px; }
   .workshop { grid-template-columns: 1fr; }
